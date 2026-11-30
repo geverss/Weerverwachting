@@ -1,22 +1,12 @@
 {
-  "2026-11-29": {
-    "datum": "Sunday 29 November 2026",
-    "maan": "3 dagen vóór Laatste Kwartier (halve maan); afnemende maan (ca. 81% verlicht, doodtijperiode)",
-    "wemeldinge_tij": "18:38 uur — Hoogwater (HW)",
-    "stavenisse_tij": "18:33 uur — Hoogwater (HW)",
-    "wind_oosterschelde": "Z, 4 Bft (ca. 14 knopen) — 4°C, 100% regen",
-    "weer_nijlen": "Z, 3 Bft (ca. 7 knopen) — 4°C, 100% regen",
-    "wind": "Z, 4 Bft (ca. 14 knopen) — 4°C, 100% regen",
-    "zon": "Zonsopgang: 08:23 uur / Zonsondergang: 16:42 uur"
-  },
   "2026-11-30": {
     "datum": "Monday 30 November 2026",
     "maan": "2 dagen vóór Laatste Kwartier (halve maan); afnemende maan (ca. 72% verlicht, doodtijperiode)",
     "wemeldinge_tij": "19:28 uur — Hoogwater (HW)",
     "stavenisse_tij": "19:23 uur — Hoogwater (HW)",
-    "wind_oosterschelde": "ZZW, 4 Bft (ca. 12 knopen) — 7°C, 0% regen",
-    "weer_nijlen": "Z, 2 Bft (ca. 6 knopen) — 9°C, 0% regen",
-    "wind": "ZZW, 4 Bft (ca. 12 knopen) — 7°C, 0% regen",
+    "wind_oosterschelde": "Z, 4 Bft (ca. 14 knopen) — 6°C, 2% regen",
+    "weer_nijlen": "Z, 3 Bft (ca. 8 knopen) — 8°C, 6% regen",
+    "wind": "Z, 4 Bft (ca. 14 knopen) — 6°C, 2% regen",
     "zon": "Zonsopgang: 08:25 uur / Zonsondergang: 16:41 uur"
   },
   "2026-12-01": {
@@ -24,9 +14,9 @@
     "maan": "1 dag vóór Laatste Kwartier (halve maan); afnemende maan (ca. 62% verlicht, doodtijperiode)",
     "wemeldinge_tij": "20:18 uur — Hoogwater (HW)",
     "stavenisse_tij": "20:13 uur — Hoogwater (HW)",
-    "wind_oosterschelde": "Z, 4 Bft (ca. 14 knopen) — 6°C, 23% regen",
-    "weer_nijlen": "Z, 3 Bft (ca. 8 knopen) — 6°C, 10% regen",
-    "wind": "Z, 4 Bft (ca. 14 knopen) — 6°C, 23% regen",
+    "wind_oosterschelde": "Z, 4 Bft (ca. 15 knopen) — 6°C, 69% regen",
+    "weer_nijlen": "Z, 3 Bft (ca. 9 knopen) — 7°C, 34% regen",
+    "wind": "Z, 4 Bft (ca. 15 knopen) — 6°C, 69% regen",
     "zon": "Zonsopgang: 08:26 uur / Zonsondergang: 16:40 uur"
   },
   "2026-12-02": {
@@ -34,9 +24,9 @@
     "maan": "vandaag Laatste Kwartier (halve maan); afnemende maan (ca. 52% verlicht, doodtijperiode)",
     "wemeldinge_tij": "21:08 uur — Hoogwater (HW)",
     "stavenisse_tij": "21:03 uur — Hoogwater (HW)",
-    "wind_oosterschelde": "Z, 4 Bft (ca. 14 knopen) — 10°C, 69% regen",
-    "weer_nijlen": "ZZW, 3 Bft (ca. 9 knopen) — 9°C, 73% regen",
-    "wind": "Z, 4 Bft (ca. 14 knopen) — 10°C, 69% regen",
+    "wind_oosterschelde": "ZZW, 4 Bft (ca. 14 knopen) — 8°C, 64% regen",
+    "weer_nijlen": "Z, 3 Bft (ca. 9 knopen) — 8°C, 43% regen",
+    "wind": "ZZW, 4 Bft (ca. 14 knopen) — 8°C, 64% regen",
     "zon": "Zonsopgang: 08:28 uur / Zonsondergang: 16:40 uur"
   },
   "2026-12-03": {
@@ -44,9 +34,9 @@
     "maan": "1 dag na Laatste Kwartier (halve maan); afnemende maan (ca. 41% verlicht, doodtijperiode)",
     "wemeldinge_tij": "21:58 uur — Hoogwater (HW)",
     "stavenisse_tij": "21:53 uur — Hoogwater (HW)",
-    "wind_oosterschelde": "ONO, 4 Bft (ca. 11 knopen) — 8°C, 48% regen",
-    "weer_nijlen": "ONO, 3 Bft (ca. 7 knopen) — 6°C, 44% regen",
-    "wind": "ONO, 4 Bft (ca. 11 knopen) — 8°C, 48% regen",
+    "wind_oosterschelde": "O, 3 Bft (ca. 8 knopen) — 9°C, 54% regen",
+    "weer_nijlen": "ZO, 2 Bft (ca. 4 knopen) — 8°C, 53% regen",
+    "wind": "O, 3 Bft (ca. 8 knopen) — 9°C, 54% regen",
     "zon": "Zonsopgang: 08:29 uur / Zonsondergang: 16:39 uur"
   },
   "2026-12-04": {
@@ -54,9 +44,9 @@
     "maan": "2 dagen na Laatste Kwartier (halve maan); afnemende maan (ca. 31% verlicht, doodtijperiode)",
     "wemeldinge_tij": "22:48 uur — Hoogwater (HW)",
     "stavenisse_tij": "22:43 uur — Hoogwater (HW)",
-    "wind_oosterschelde": "ONO, 3 Bft (ca. 8 knopen) — 7°C, 2% regen",
-    "weer_nijlen": "ONO, 3 Bft (ca. 7 knopen) — 7°C, 4% regen",
-    "wind": "ONO, 3 Bft (ca. 8 knopen) — 7°C, 2% regen",
+    "wind_oosterschelde": "O, 3 Bft (ca. 7 knopen) — 8°C, 2% regen",
+    "weer_nijlen": "O, 2 Bft (ca. 4 knopen) — 7°C, 3% regen",
+    "wind": "O, 3 Bft (ca. 7 knopen) — 8°C, 2% regen",
     "zon": "Zonsopgang: 08:30 uur / Zonsondergang: 16:39 uur"
   },
   "2026-12-05": {
@@ -64,9 +54,9 @@
     "maan": "3 dagen na Laatste Kwartier (halve maan); afnemende maan (ca. 22% verlicht, doodtijperiode)",
     "wemeldinge_tij": "23:38 uur — Hoogwater (HW)",
     "stavenisse_tij": "23:33 uur — Hoogwater (HW)",
-    "wind_oosterschelde": "O, 2 Bft (ca. 6 knopen) — 5°C, 1% regen",
-    "weer_nijlen": "ONO, 2 Bft (ca. 5 knopen) — 4°C, 0% regen",
-    "wind": "O, 2 Bft (ca. 6 knopen) — 5°C, 1% regen",
+    "wind_oosterschelde": "Z, 2 Bft (ca. 6 knopen) — 6°C, 6% regen",
+    "weer_nijlen": "ZZO, 2 Bft (ca. 4 knopen) — 6°C, 1% regen",
+    "wind": "Z, 2 Bft (ca. 6 knopen) — 6°C, 6% regen",
     "zon": "Zonsopgang: 08:31 uur / Zonsondergang: 16:38 uur"
   },
   "2026-12-06": {
@@ -74,9 +64,9 @@
     "maan": "4 dagen vóór Nieuwe Maan; afnemende maan (ca. 14% verlicht, doodtijperiode)",
     "wemeldinge_tij": "18:16 uur — Laagwater (LW)",
     "stavenisse_tij": "18:11 uur — Laagwater (LW)",
-    "wind_oosterschelde": "ONO, 2 Bft (ca. 5 knopen) — 2°C, 2% regen",
-    "weer_nijlen": "NNO, 1 Bft (ca. 3 knopen) — 2°C, 2% regen",
-    "wind": "ONO, 2 Bft (ca. 5 knopen) — 2°C, 2% regen",
+    "wind_oosterschelde": "ZZW, 3 Bft (ca. 7 knopen) — 6°C, 16% regen",
+    "weer_nijlen": "ZW, 2 Bft (ca. 4 knopen) — 6°C, 16% regen",
+    "wind": "ZZW, 3 Bft (ca. 7 knopen) — 6°C, 16% regen",
     "zon": "Zonsopgang: 08:33 uur / Zonsondergang: 16:38 uur"
   },
   "2026-12-07": {
@@ -84,9 +74,9 @@
     "maan": "3 dagen vóór Nieuwe Maan; afnemende maan (ca. 7% verlicht, doodtijperiode)",
     "wemeldinge_tij": "19:06 uur — Laagwater (LW)",
     "stavenisse_tij": "19:01 uur — Laagwater (LW)",
-    "wind_oosterschelde": "O, 2 Bft (ca. 4 knopen) — 2°C, 9% regen",
-    "weer_nijlen": "ONO, 1 Bft (ca. 3 knopen) — 0°C, 7% regen",
-    "wind": "O, 2 Bft (ca. 4 knopen) — 2°C, 9% regen",
+    "wind_oosterschelde": "ZW, 4 Bft (ca. 13 knopen) — 10°C, 22% regen",
+    "weer_nijlen": "ZW, 3 Bft (ca. 9 knopen) — 8°C, 18% regen",
+    "wind": "ZW, 4 Bft (ca. 13 knopen) — 10°C, 22% regen",
     "zon": "Zonsopgang: 08:34 uur / Zonsondergang: 16:37 uur"
   },
   "2026-12-08": {
@@ -94,9 +84,9 @@
     "maan": "2 dagen vóór Nieuwe Maan; afnemende maan (ca. 3% verlicht, doodtijperiode)",
     "wemeldinge_tij": "19:56 uur — Laagwater (LW)",
     "stavenisse_tij": "19:51 uur — Laagwater (LW)",
-    "wind_oosterschelde": "WNW, 3 Bft (ca. 8 knopen) — 7°C, 25% regen",
-    "weer_nijlen": "WZW, 2 Bft (ca. 5 knopen) — 4°C, 25% regen",
-    "wind": "WNW, 3 Bft (ca. 8 knopen) — 7°C, 25% regen",
+    "wind_oosterschelde": "N, 5 Bft (ca. 16 knopen) — 10°C, 22% regen",
+    "weer_nijlen": "NNW, 3 Bft (ca. 8 knopen) — 8°C, 18% regen",
+    "wind": "N, 5 Bft (ca. 16 knopen) — 10°C, 22% regen",
     "zon": "Zonsopgang: 08:35 uur / Zonsondergang: 16:37 uur"
   },
   "2026-12-09": {
@@ -104,9 +94,9 @@
     "maan": "1 dag vóór Nieuwe Maan; afnemende maan (ca. 0% verlicht, doodtijperiode)",
     "wemeldinge_tij": "20:46 uur — Laagwater (LW)",
     "stavenisse_tij": "20:41 uur — Laagwater (LW)",
-    "wind_oosterschelde": "NW, 3 Bft (ca. 8 knopen) — 6°C, 29% regen",
-    "weer_nijlen": "WZW, 2 Bft (ca. 4 knopen) — 5°C, 26% regen",
-    "wind": "NW, 3 Bft (ca. 8 knopen) — 6°C, 29% regen",
+    "wind_oosterschelde": "ONO, 3 Bft (ca. 10 knopen) — 8°C, 18% regen",
+    "weer_nijlen": "NO, 3 Bft (ca. 7 knopen) — 7°C, 12% regen",
+    "wind": "ONO, 3 Bft (ca. 10 knopen) — 8°C, 18% regen",
     "zon": "Zonsopgang: 08:36 uur / Zonsondergang: 16:37 uur"
   },
   "2026-12-10": {
@@ -114,9 +104,9 @@
     "maan": "vandaag Nieuwe Maan; wassende maan (ca. 0% verlicht, springtijperiode)",
     "wemeldinge_tij": "21:36 uur — Laagwater (LW)",
     "stavenisse_tij": "21:31 uur — Laagwater (LW)",
-    "wind_oosterschelde": "NO, 4 Bft (ca. 14 knopen) — 3°C, 35% regen",
-    "weer_nijlen": "NNO, 3 Bft (ca. 9 knopen) — 2°C, 31% regen",
-    "wind": "NO, 4 Bft (ca. 14 knopen) — 3°C, 35% regen",
+    "wind_oosterschelde": "WZW, 3 Bft (ca. 8 knopen) — 9°C, 20% regen",
+    "weer_nijlen": "ZW, 2 Bft (ca. 6 knopen) — 7°C, 21% regen",
+    "wind": "WZW, 3 Bft (ca. 8 knopen) — 9°C, 20% regen",
     "zon": "Zonsopgang: 08:37 uur / Zonsondergang: 16:37 uur"
   },
   "2026-12-11": {
@@ -124,9 +114,9 @@
     "maan": "1 dag na Nieuwe Maan; wassende maan (ca. 2% verlicht, springtijperiode)",
     "wemeldinge_tij": "22:26 uur — Laagwater (LW)",
     "stavenisse_tij": "22:21 uur — Laagwater (LW)",
-    "wind_oosterschelde": "NO, 4 Bft (ca. 14 knopen) — 3°C, 34% regen",
-    "weer_nijlen": "NNO, 3 Bft (ca. 10 knopen) — 2°C, 27% regen",
-    "wind": "NO, 4 Bft (ca. 14 knopen) — 3°C, 34% regen",
+    "wind_oosterschelde": "W, 3 Bft (ca. 7 knopen) — 9°C, 35% regen",
+    "weer_nijlen": "W, 2 Bft (ca. 5 knopen) — 9°C, 24% regen",
+    "wind": "W, 3 Bft (ca. 7 knopen) — 9°C, 35% regen",
     "zon": "Zonsopgang: 08:38 uur / Zonsondergang: 16:36 uur"
   },
   "2026-12-12": {
@@ -134,9 +124,9 @@
     "maan": "2 dagen na Nieuwe Maan; wassende maan (ca. 7% verlicht, springtijperiode)",
     "wemeldinge_tij": "23:16 uur — Laagwater (LW)",
     "stavenisse_tij": "23:11 uur — Laagwater (LW)",
-    "wind_oosterschelde": "W, 4 Bft (ca. 12 knopen) — 6°C, 42% regen",
-    "weer_nijlen": "ZW, 3 Bft (ca. 9 knopen) — 4°C, 34% regen",
-    "wind": "W, 4 Bft (ca. 12 knopen) — 6°C, 42% regen",
+    "wind_oosterschelde": "W, 4 Bft (ca. 11 knopen) — 10°C, 33% regen",
+    "weer_nijlen": "WZW, 3 Bft (ca. 8 knopen) — 9°C, 35% regen",
+    "wind": "W, 4 Bft (ca. 11 knopen) — 10°C, 33% regen",
     "zon": "Zonsopgang: 08:39 uur / Zonsondergang: 16:36 uur"
   },
   "2026-12-13": {
@@ -144,9 +134,9 @@
     "maan": "3 dagen na Nieuwe Maan; wassende maan (ca. 13% verlicht, springtijperiode)",
     "wemeldinge_tij": "17:53 uur — Hoogwater (HW)",
     "stavenisse_tij": "17:48 uur — Hoogwater (HW)",
-    "wind_oosterschelde": "Geen modelverwachting (>14 dagen vooruit)",
-    "weer_nijlen": "Geen modelverwachting (>14 dagen vooruit)",
-    "wind": "Geen modelverwachting (>14 dagen vooruit)",
+    "wind_oosterschelde": "N, 4 Bft (ca. 11 knopen) — 9°C, 32% regen",
+    "weer_nijlen": "NNW, 3 Bft (ca. 8 knopen) — 9°C, 24% regen",
+    "wind": "N, 4 Bft (ca. 11 knopen) — 9°C, 32% regen",
     "zon": "Zonsopgang: 08:40 uur / Zonsondergang: 16:36 uur"
   },
   "2026-12-14": {
@@ -348,5 +338,15 @@
     "weer_nijlen": "Geen modelverwachting (>14 dagen vooruit)",
     "wind": "Geen modelverwachting (>14 dagen vooruit)",
     "zon": "Zonsopgang: 08:48 uur / Zonsondergang: 16:46 uur"
+  },
+  "2027-01-03": {
+    "datum": "Sunday 03 January 2027",
+    "maan": "2 dagen na Laatste Kwartier (halve maan); afnemende maan (ca. 26% verlicht, doodtijperiode)",
+    "wemeldinge_tij": "22:58 uur — Hoogwater (HW)",
+    "stavenisse_tij": "22:53 uur — Hoogwater (HW)",
+    "wind_oosterschelde": "Geen modelverwachting (>14 dagen vooruit)",
+    "weer_nijlen": "Geen modelverwachting (>14 dagen vooruit)",
+    "wind": "Geen modelverwachting (>14 dagen vooruit)",
+    "zon": "Zonsopgang: 08:48 uur / Zonsondergang: 16:47 uur"
   }
 }
